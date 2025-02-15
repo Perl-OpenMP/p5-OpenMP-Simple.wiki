@@ -28,3 +28,21 @@
 | **TODO**     | `PerlOMP_FREE_FLOAT_ARRAY`              | Frees a C array of floats created from a Perl structure.                                       |
 | **TODO**     | `PerlOMP_FREE_2D_FLOAT_ARRAY`           | Frees a 2D C array of floats created from a Perl structure.                                    |
 | **TODO**     | `PerlOMP_FREE_MIXED_ARRAY`              | Frees a C array with mixed data types created from a Perl structure.                           |
+
+### **Verification Functions and Macros for Array Contents**
+
+| **Complete** | **Macro Name**                          | **Description**                                                                                 |
+|--------------|-----------------------------------------|-------------------------------------------------------------------------------------------------|
+| **TODO**     | `PerlOMP_VERIFY_1D_Array`               | Checks if a Perl variable is a valid 1D array reference.                                         |
+| **TODO**     | `PerlOMP_VERIFY_2D_AoA`                 | Checks if a Perl variable is a valid 2D array of arrays reference.                              |
+| **TODO**     | `PerlOMP_VERIFY_1D_FLOAT_ARRAY`         | Verifies that the 1D array contains only floats.                                                |
+| **TODO**     | `PerlOMP_VERIFY_1D_INT_ARRAY`           | Verifies that the 1D array contains only integers.                                              |
+| **TODO**     | `PerlOMP_VERIFY_1D_DOUBLE_ARRAY`        | Verifies that the 1D array contains only doubles.                                               |
+| **TODO**     | `PerlOMP_VERIFY_1D_CHAR_ARRAY`          | Verifies that the 1D array contains only characters (strings).                                  |
+| **TODO**     | `PerlOMP_VERIFY_1D_MIXED_ARRAY`         | Verifies that the 1D array contains mixed types (if needed, use type-specific checks).          |
+| **TODO**     | `PerlOMP_VERIFY_2D_FLOAT_ARRAY`         | Verifies that the 2D array of arrays contains only floats.                                      |
+| **TODO**     | `PerlOMP_VERIFY_2D_INT_ARRAY`           | Verifies that the 2D array of arrays contains only integers.                                    |
+| **TODO**     | `PerlOMP_VERIFY_2D_DOUBLE_ARRAY`        | Verifies that the 2D array of arrays contains only doubles.                                     |
+| **TODO**     | `PerlOMP_VERIFY_2D_STRING_ARRAY`        | Verifies that the 2D array of arrays contains only strings.                                     |
+| **TODO**     | `PerlOMP_VERIFY_2D_MIXED_ARRAY`         | Verifies that the 2D array of arrays contains mixed data types.                                 |
+
