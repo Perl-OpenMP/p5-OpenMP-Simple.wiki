@@ -1,8 +1,8 @@
 | **Complete** | **Macro Name**                          | **Description**                                                                                 |
 |--------------|-----------------------------------------|-------------------------------------------------------------------------------------------------|
-| **DONE**     | `PerlOMP_1D_Array_NUM_ELEMENTS`         | Returns the number of elements in a 1D Perl array.                                             |
-| **TEST**     | `PerlOMP_2D_AoA_NUM_ROWS`               | Returns the number of rows in a 2D Perl array of arrays.                                       |
-| **TEST**     | `PerlOMP_2D_AoA_NUM_COLS`               | Returns the number of columns in a 2D Perl array of arrays.                                    |
+| **INTEST**     | `PerlOMP_1D_Array_NUM_ELEMENTS`         | Returns the number of elements in a 1D Perl array.                                             |
+| **INTEST**     | `PerlOMP_2D_AoA_NUM_ROWS`               | Returns the number of rows in a 2D Perl array of arrays.                                       |
+| **INTEST**     | `PerlOMP_2D_AoA_NUM_COLS`               | Returns the number of columns in a 2D Perl array of arrays.                                    |
 | **TODO**     | `PerlOMP_1D_Array_TO_1D_FLOAT_ARRAY`    | Converts a 1D Perl array to a C array of floats.                                               |
 | **TODO**     | `PerlOMP_1D_Array_TO_1D_INT_ARRAY`      | Converts a 1D Perl array to a C array of integers.                                             |
 | **TODO**     | `PerlOMP_1D_Array_TO_1D_DOUBLE_ARRAY`   | Converts a 1D Perl array to a C array of doubles.                                              |
