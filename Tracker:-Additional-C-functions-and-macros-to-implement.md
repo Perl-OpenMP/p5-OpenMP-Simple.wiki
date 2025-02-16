@@ -3,8 +3,8 @@
 | **IN TEST**     | `PerlOMP_1D_Array_NUM_ELEMENTS`         | Returns the number of elements in a 1D Perl array.                                             |
 | **IN TEST**     | `PerlOMP_2D_AoA_NUM_ROWS`               | Returns the number of rows in a 2D Perl array of arrays.                                       |
 | **IN TEST**     | `PerlOMP_2D_AoA_NUM_COLS`               | Returns the number of columns in a 2D Perl array of arrays.                                    |
-| **TODO**     | `PerlOMP_1D_Array_TO_1D_FLOAT_ARRAY`    | Converts a 1D Perl array to a C array of floats.                                               |
-| **TODO**     | `PerlOMP_1D_Array_TO_1D_INT_ARRAY`      | Converts a 1D Perl array to a C array of integers.                                             |
+| **DONE**     | `PerlOMP_1D_Array_TO_1D_FLOAT_ARRAY`    | Converts a 1D Perl array to a C array of floats.                                               |
+| **DONE**     | `PerlOMP_1D_Array_TO_1D_INT_ARRAY`      | Converts a 1D Perl array to a C array of integers.                                             |
 | **TODO**     | `PerlOMP_1D_Array_TO_1D_DOUBLE_ARRAY`   | Converts a 1D Perl array to a C array of doubles.                                              |
 | **TODO**     | `PerlOMP_1D_Array_TO_1D_CHAR_ARRAY`     | Converts a 1D Perl array to a C array of characters.                                           |
 | **TODO**     | `PerlOMP_1D_Array_TO_1D_MIXED_ARRAY`    | Converts a 1D Perl array with mixed data types to a generic C array.                           |
