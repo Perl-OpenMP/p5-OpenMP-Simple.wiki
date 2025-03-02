@@ -10,7 +10,7 @@
 | **DOING**     | `PerlOMP_1D_Array_TO_1D_MIXED_ARRAY`    | Converts a 1D Perl array with mixed data types to a generic C array.                           |
 | **TODO**     | `PerlOMP_2D_AoA_TO_2D_FLOAT_ARRAY`      | Converts a 2D Perl array of arrays to a 2D C array of floats.                                  |
 | **DONE**     | `PerlOMP_2D_AoA_TO_2D_INT_ARRAY`        | Converts a 2D Perl array of arrays to a 2D C array of integers.                                |
-| **DONE**     | `PerlOMP_2D_AoA_TO_2D_DOUBLE_ARRAY`     | Converts a 2D Perl array of arrays to a 2D C array of doubles.                                 |
+| **NOT DOING**     | `PerlOMP_2D_AoA_TO_2D_DOUBLE_ARRAY`     | Converts a 2D Perl array of arrays to a 2D C array of doubles.                                 |
 | **TODO**     | `PerlOMP_2D_AoA_TO_2D_STRING_ARRAY`     | Converts a 2D Perl array of arrays to a 2D C array of strings.                                 |
 | **TODO**     | `PerlOMP_2D_AoA_TO_2D_MIXED_ARRAY`      | Converts a 2D Perl array of arrays with mixed data types to a generic 2D C array.              |
 | **TODO**     | `PerlOMP_1D_FLOAT_ARRAY_TO_Array`       | Converts a C array of floats to a 1D Perl array.                                               |
