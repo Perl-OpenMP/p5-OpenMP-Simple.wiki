@@ -36,16 +36,6 @@ TODO | PerlOMP_2D_STRING_ARRAY_TO_AoA | Converts a C 2D array of strings to a 2D
 TODO | PerlOMP_VERIFY_2D_AoA | Checks if a Perl variable is a valid 2D array of arrays reference.
 TODO | PerlOMP_FREE_2D_FLOAT_ARRAY | Frees a 2D C array of floats created from a Perl structure.
 
-
-<hr>
-<h3><strong>Sorting Rules Applied:</strong></h3>
-<ol>
-<li><strong>Sorted alphabetically by function name, ignoring status.</strong></li>
-<li><strong>1D functions appear before 2D functions naturally due to naming.</strong></li>
-<li><strong>Threaded (<code>_r</code>) versions stay immediately after their base function.</strong></li>
-<li><strong>No changes to function descriptions or categories.</strong></li>
-</ol>
-
 ### **Verification Functions and Macros for Array Contents**
 
 | **Complete** | **Macro Name**                          | **Description**                                                                                 |
