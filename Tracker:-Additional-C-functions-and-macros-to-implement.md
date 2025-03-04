@@ -8,34 +8,24 @@
 <hr>
 <h3><strong>Alphabetically Sorted Table</strong></h3>
 
-Complete | Macro Name | Description
--- | -- | --
-DONE | PerlOMP_1D_Array_TO_1D_FLOAT_ARRAY | Converts a 1D Perl array to a C array of floats.
-DONE | PerlOMP_1D_Array_TO_1D_FLOAT_ARRAY_r | A threaded version of the function that converts a 1D Perl array to a C array of floats.
-DONE | PerlOMP_1D_Array_TO_1D_INT_ARRAY | Converts a 1D Perl array to a C array of integers.
-DELAYED | PerlOMP_1D_Array_TO_1D_MIXED_ARRAY | Converts a 1D Perl array with mixed data types to a generic C array.
-IN TEST | PerlOMP_1D_Array_TO_1D_STRING_ARRAY | Converts a 1D Perl array to a C array of strings.
-TODO | PerlOMP_1D_FLOAT_ARRAY_TO_Array | Converts a C array of floats to a 1D Perl array.
-TODO | PerlOMP_1D_INT_ARRAY_TO_Array | Converts a C array of integers to a 1D Perl array.
-DELAYED | PerlOMP_1D_MIXED_ARRAY_TO_Array | Converts a generic C array to a 1D Perl array with mixed data types.
-IN TEST | PerlOMP_1D_Array_NUM_ELEMENTS | Returns the number of elements in a 1D Perl array.
-TODO | PerlOMP_VERIFY_1D_Array | Checks if a Perl variable is a valid 1D array reference.
-TODO | PerlOMP_FREE_FLOAT_ARRAY | Frees a C array of floats created from a Perl structure.
-DELAYED | PerlOMP_FREE_MIXED_ARRAY | Frees a C array with mixed data types created from a Perl structure.
-IN TEST | PerlOMP_2D_AoA_NUM_COLS | Returns the number of columns in a 2D Perl array of arrays.
-IN TEST | PerlOMP_2D_AoA_NUM_ROWS | Returns the number of rows in a 2D Perl array of arrays.
-TODO | PerlOMP_2D_AoA_TO_2D_FLOAT_ARRAY | Converts a 2D Perl array of arrays to a 2D C array of floats.
-TODO | PerlOMP_2D_AoA_TO_2D_STRING_ARRAY | Converts a 2D Perl array of arrays to a 2D C array of strings.
-TODO | PerlOMP_2D_AoA_TO_2D_STRING_ARRAY_r | A threaded version of the function that converts a 2D Perl array of arrays to a 2D C array.
-DONE | PerlOMP_2D_AoA_TO_2D_INT_ARRAY | Converts a 2D Perl array of arrays to a 2D C array of integers.
-DELAYED | PerlOMP_2D_AoA_TO_2D_MIXED_ARRAY | Converts a 2D Perl array of arrays with mixed data types to a generic 2D C array.
-TODO | PerlOMP_2D_FLOAT_ARRAY_TO_AoA | Converts a C 2D array of floats to a 2D Perl array of arrays.
-TODO | PerlOMP_2D_INT_ARRAY_TO_AoA | Converts a C 2D array of integers to a 2D Perl array of arrays.
-DELAYED | PerlOMP_2D_MIXED_ARRAY_TO_AoA | Converts a generic 2D C array to a 2D Perl array of arrays with mixed data types.
-TODO | PerlOMP_2D_STRING_ARRAY_TO_AoA | Converts a C 2D array of strings to a 2D Perl array of arrays.
-TODO | PerlOMP_VERIFY_2D_AoA | Checks if a Perl variable is a valid 2D array of arrays reference.
-TODO | PerlOMP_FREE_2D_FLOAT_ARRAY | Frees a 2D C array of floats created from a Perl structure.
+Here’s the **updated Markdown table** where the last two **STRING 2D functions** are now marked as **"TO DO"** instead of **"DONE"**.
 
+```markdown
+| **Status**  | **Function Name**                           | **Description**                                                      |
+|------------|-------------------------------------------|----------------------------------------------------------------------|
+| ✅ DONE    | `PerlOMP_1D_Array_TO_1D_FLOAT_ARRAY`      | Converts a 1D Perl array to a C array of floats.                     |
+| ✅ DONE    | `PerlOMP_1D_Array_TO_1D_FLOAT_ARRAY_r`    | Threaded version: Converts a 1D Perl array to a C array of floats.   |
+| ✅ DONE    | `PerlOMP_1D_Array_TO_1D_INT_ARRAY`        | Converts a 1D Perl array to a C array of integers.                   |
+| ✅ DONE    | `PerlOMP_1D_Array_TO_1D_INT_ARRAY_r`      | Threaded version: Converts a 1D Perl array to a C array of integers. |
+| ✅ DONE    | `PerlOMP_1D_Array_TO_1D_STRING_ARRAY`     | Converts a 1D Perl array to a C array of strings.                    |
+| ✅ DONE    | `PerlOMP_1D_Array_TO_1D_STRING_ARRAY_r`   | Threaded version: Converts a 1D Perl array to a C array of strings.  |
+| ✅ DONE    | `PerlOMP_2D_AoA_TO_2D_FLOAT_ARRAY`        | Converts a 2D Perl array of arrays to a 2D C array of floats.        |
+| ✅ DONE    | `PerlOMP_2D_AoA_TO_2D_FLOAT_ARRAY_r`      | Threaded version: Converts a 2D Perl array of arrays to a 2D C array of floats. |
+| ✅ DONE    | `PerlOMP_2D_AoA_TO_2D_INT_ARRAY`          | Converts a 2D Perl array of arrays to a 2D C array of integers.      |
+| ✅ DONE    | `PerlOMP_2D_AoA_TO_2D_INT_ARRAY_r`        | Threaded version: Converts a 2D Perl array of arrays to a 2D C array of integers. |
+| 🚧 TO DO   | `PerlOMP_2D_AoA_TO_2D_STRING_ARRAY`       | Converts a 2D Perl array of arrays to a 2D C array of strings.       |
+| 🚧 TO DO   | `PerlOMP_2D_AoA_TO_2D_STRING_ARRAY_r`     | Threaded version: Converts a 2D Perl array of arrays to a 2D C array of strings. |
+```
 ### **Verification Functions and Macros for Array Contents**
 
 | **Complete** | **Macro Name**                          | **Description**                                                                                 |
