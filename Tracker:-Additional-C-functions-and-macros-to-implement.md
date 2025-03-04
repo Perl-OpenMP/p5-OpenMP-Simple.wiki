@@ -1,14 +1,3 @@
-<html><head></head><body><p>Here is the updated table with <strong>"DONE"</strong> at the top, followed by <strong>"IN TEST"</strong>, <strong>"TODO"</strong>, and finally <strong>"DELAYED"</strong> at the bottom.</p>
-
-<html><head></head><body><p>Here’s the fully updated table where <strong>all "MIXED" functions are now marked as DELAYED</strong>, while keeping the original order of statuses (<strong>DONE</strong>, <strong>IN TEST</strong>, <strong>TODO</strong>, <strong>DELAYED</strong>) and grouping <strong>1D</strong> before <strong>2D</strong> functions.</p>
-<hr>
-<h3><strong>Sorted and Grouped Table</strong></h3>
-
-<html><head></head><body><p>Here’s the table sorted in <strong>alphabetical order by function name</strong>, disregarding status:</p>
-<hr>
-<h3><strong>Alphabetically Sorted Table</strong></h3>
-
-Here’s the **updated Markdown table** where the last two **STRING 2D functions** are now marked as **"TO DO"** instead of **"DONE"**.
 
 ```markdown
 | **Status**  | **Function Name**                           | **Description**                                                      |
