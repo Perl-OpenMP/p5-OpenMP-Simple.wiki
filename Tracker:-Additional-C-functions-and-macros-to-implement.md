@@ -11,7 +11,7 @@
 Complete | Macro Name | Description
 -- | -- | --
 DONE | PerlOMP_1D_Array_TO_1D_FLOAT_ARRAY | Converts a 1D Perl array to a C array of floats.
-TODO | PerlOMP_1D_Array_TO_1D_FLOAT_ARRAY_r | A threaded version of the function that converts a 1D Perl array to a C array of floats.
+DONE | PerlOMP_1D_Array_TO_1D_FLOAT_ARRAY_r | A threaded version of the function that converts a 1D Perl array to a C array of floats.
 DONE | PerlOMP_1D_Array_TO_1D_INT_ARRAY | Converts a 1D Perl array to a C array of integers.
 DELAYED | PerlOMP_1D_Array_TO_1D_MIXED_ARRAY | Converts a 1D Perl array with mixed data types to a generic C array.
 IN TEST | PerlOMP_1D_Array_TO_1D_STRING_ARRAY | Converts a 1D Perl array to a C array of strings.
