@@ -11,8 +11,8 @@
 | ✅ DONE    | `PerlOMP_2D_AoA_TO_2D_FLOAT_ARRAY_r`      | Threaded version: Converts a 2D Perl array of arrays to a 2D C array of floats. |
 | ✅ DONE    | `PerlOMP_2D_AoA_TO_2D_INT_ARRAY`          | Converts a 2D Perl array of arrays to a 2D C array of integers.      |
 | ✅ DONE    | `PerlOMP_2D_AoA_TO_2D_INT_ARRAY_r`        | Threaded version: Converts a 2D Perl array of arrays to a 2D C array of integers. |
-| 🚧 TO DO   | `PerlOMP_2D_AoA_TO_2D_STRING_ARRAY`       | Converts a 2D Perl array of arrays to a 2D C array of strings.       |
-| 🚧 TO DO   | `PerlOMP_2D_AoA_TO_2D_STRING_ARRAY_r`     | Threaded version: Converts a 2D Perl array of arrays to a 2D C array of strings. |
+| 🚧 TODO   | `PerlOMP_2D_AoA_TO_2D_STRING_ARRAY`       | Converts a 2D Perl array of arrays to a 2D C array of strings.       |
+| 🚧 TODO   | `PerlOMP_2D_AoA_TO_2D_STRING_ARRAY_r`     | Threaded version: Converts a 2D Perl array of arrays to a 2D C array of strings. |
 
 ### **Verification Functions and Macros for Array Contents**
 
